@@ -1,0 +1,1 @@
+More info at https://launchpad.net/~beardoverflow/+archive/ubuntu/telegram-desktop
